@@ -1,0 +1,6 @@
+{
+  "name": "VÉRIANO — Architectural Sanitaryware, Culinary & Building Solutions",
+  "description": "Luxury architectural sanitaryware, kitchen appliances, cookware, and precision building solutions with integrated e-commerce, Razorpay checkout, and enterprise CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
